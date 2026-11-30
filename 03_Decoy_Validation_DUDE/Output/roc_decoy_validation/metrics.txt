@@ -1,0 +1,25 @@
+
+============================================================
+PLANTS - Original Dataset Metrics
+============================================================
+Threshold: 100.0
+Accuracy: 0.0197
+ROC AUC: 0.8385
+PR AUC: 0.1094
+Sensitivity (Recall): 1.0000
+Specificity: 0.0025
+
+Confusion Matrix:
+[[   7 2742]
+ [   0   48]]
+
+PLANTS - Balanced Dataset Metrics
+Accuracy: 0.5013
+ROC AUC: 0.8431
+PR AUC: 0.8240
+Sensitivity (Recall): 1.0000
+Specificity: 0.0025
+
+Confusion Matrix (Balanced Dataset):
+[[   7 2742]
+ [   0 2749]]
