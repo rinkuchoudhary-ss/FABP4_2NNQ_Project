@@ -1,0 +1,147 @@
+* ---- 
+* Built parameters for lig.mol2 
+*    by user vzoete     Fri Nov 20 05:30:28 UTC 2026 
+* ---- 
+*
+
+BONDS
+CB   CB    401.068     1.3740 
+CB   HCMM  381.853     1.0840 
+CR   C=O   301.539     1.4920 
+CR   OR    363.214     1.4180 
+CR   HCMM  342.991     1.0930 
+C=O  OR    417.476     1.3550 
+C=O  O=C   931.963     1.2220 
+CB   OR    404.019     1.3760 
+CR   CR    306.432     1.5080 
+CB   C5B   378.902     1.4320 
+C5B  C5A   512.256     1.3770 
+C5B  C5B   310.390     1.4180 
+C5A  CR    322.481     1.4710 
+C5A  NPYL  453.459     1.3640 
+CB   NPYL  406.609     1.3880 
+OR   HOCO  532.766     0.9810 
+NPYL N5A   396.750     1.3390 
+N5A  C5B   594.297     1.3350 
+
+ANGLES
+CB   CB   CB     48.145    119.9770 
+CB   CB   HCMM   40.517    120.5710 
+CB   CB   OR     69.663    116.4950 
+C5B  CB   CB     65.633    118.9730 
+CB   C5B  C5A    71.966    120.0000 
+CB   C5B  C5B    55.558    128.6730 
+C5A  C5B  C5B    62.322    108.2390 
+C5B  C5A  NPYL   58.508    107.2550 
+C5B  C5A  CR     53.039    131.3780 
+NPYL C5A  CR     67.288    121.8320 
+CB   CB   NPYL   77.579    114.6220 
+C5A  NPYL CB     66.352    125.3120 
+C5A  NPYL N5A    92.404    112.0870 
+CB   NPYL N5A    77.723    121.0900 
+NPYL N5A  C5B   125.076    101.5500 
+C5B  C5B  N5A    65.921    113.5700 
+CB   C5B  N5A    67.792    122.8660 
+C=O  CR   OR     37.998    104.1120 
+C=O  CR   HCMM   46.778    108.3850 
+OR   CR   HCMM   56.205    108.5770 
+HCMM CR   HCMM   37.134    108.8360 
+CR   C=O  OR     75.060    109.7160 
+CR   C=O  O=C    67.504    124.4100 
+OR   C=O  O=C    83.120    124.4250 
+CR   CR   HCMM   45.770    110.5490 
+C5A  CR   CR     72.397    110.0580 
+C5A  CR   HCMM   44.691    110.4670 
+C=O  OR   HOCO   41.956    111.9480 
+CB   OR   CR     77.363    102.8460 
+
+DIHEDRALS
+CB   CB   CB   CB       3.500  2   180.00 
+CB   CB   CB   HCMM     3.500  2   180.00 
+CB   CB   NPYL C5A      3.000  2   180.00 
+CB   CB   NPYL N5A      3.000  2   180.00 
+CB   CB   CB   OR       3.500  2   180.00 
+CB   CB   CB   NPYL     1.000  2   180.00 
+CB   CB   OR   CR       2.191  2   180.00 
+CB   OR   CR   C=O      0.100  3     0.00 
+CB   OR   CR   HCMM     0.053  3     0.00 
+CB   C5B  C5A  NPYL     0.000  1     0.00 
+CB   C5B  C5A  CR       0.000  1     0.00 
+CB   C5B  C5B  CB       0.900  2   180.00 
+CB   C5B  C5B  N5A      0.900  2   180.00 
+C5B  CB   CB   CB       1.000  2   180.00 
+C5B  CB   CB   HCMM     1.000  2   180.00 
+C5B  C5A  NPYL CB       2.000  2   180.00 
+C5B  C5A  NPYL N5A      2.000  2   180.00 
+C5B  C5A  CR   CR       0.000  1     0.00 
+C5B  C5A  CR   HCMM     0.000  1     0.00 
+C5B  C5B  CB   CB       3.500  2   180.00 
+C5B  C5B  N5A  NPYL     3.500  2   180.00 
+C5A  C5B  CB   CB       3.500  2   180.00 
+C5A  C5B  C5B  CB       3.500  2   180.00 
+C5A  C5B  C5B  N5A      3.500  2   180.00 
+C5A  NPYL N5A  C5B      2.000  2   180.00 
+C5A  CR   CR   HCMM     0.150  3     0.00 
+CB   C5B  N5A  NPYL     0.000  1     0.00 
+CB   CB   C5B  N5A      0.900  2   180.00 
+CB   NPYL C5A  CR       3.000  2   180.00 
+CB   NPYL N5A  C5B      0.000  1     0.00 
+NPYL C5A  C5B  C5B      3.500  2   180.00 
+NPYL C5A  CR   CR       0.000  1     0.00 
+NPYL C5A  CR   HCMM     0.000  1     0.00 
+NPYL CB   CB   HCMM     1.000  2   180.00 
+N5A  NPYL C5A  CR       2.000  2   180.00 
+C5B  C5B  C5A  CR       3.500  2   180.00 
+CR   C=O  OR   HOCO    -0.583  1     0.00 
+CR   C=O  OR   HOCO     2.539  2   180.00 
+CR   C=O  OR   HOCO    -0.273  3     0.00 
+OR   C=O  CR   OR       0.224  1     0.00 
+OR   C=O  CR   OR       0.326  2   180.00 
+OR   C=O  CR   OR       0.159  3     0.00 
+OR   C=O  CR   HCMM    -0.312  2   180.00 
+OR   C=O  CR   HCMM     0.165  3     0.00 
+O=C  C=O  CR   OR      -0.198  1     0.00 
+O=C  C=O  CR   OR       0.365  2   180.00 
+O=C  C=O  CR   OR      -0.070  3     0.00 
+O=C  C=O  CR   HCMM     0.330  1     0.00 
+O=C  C=O  CR   HCMM    -0.704  2   180.00 
+O=C  C=O  CR   HCMM     0.154  3     0.00 
+O=C  C=O  OR   HOCO     0.831  1     0.00 
+O=C  C=O  OR   HOCO     3.076  2   180.00 
+O=C  C=O  OR   HOCO    -0.029  3     0.00 
+OR   CB   CB   HCMM     3.500  2   180.00 
+HCMM CB   CB   HCMM     3.500  2   180.00 
+HCMM CR   CR   HCMM     0.142  1     0.00 
+HCMM CR   CR   HCMM    -0.693  2   180.00 
+HCMM CR   CR   HCMM     0.157  3     0.00 
+
+IMPROPER
+CB   CB   CB   HCMM     1.079  0     0.00 
+CB   CB   CB   CB       2.519  0     0.00 
+CB   OR   CB   CB       3.454  0     0.00 
+CB   CB   CB   NPYL     2.519  0     0.00 
+NPYL C5A  CB   N5A      1.439  0     0.00 
+C5A  C5B  NPYL CR       3.598  0     0.00 
+C5B  C5B  C5A  CB      -0.792  0     0.00 
+C5B  N5A  C5B  CB       2.879  0     0.00 
+CB   CB   C5B  CB       2.519  0     0.00 
+CR   C=O  OR   HCMM     0.000  0     0.00 
+CR   CR   C5A  HCMM     0.000  0     0.00 
+C=O  OR   CR   O=C     10.147  0     0.00 
+CR   HCMM CR   HCMM     0.000  0     0.00 
+
+NONBONDED nbxmod  5 atom cdiel shift vatom vdistance vswitch - 
+cutnb 14.0 ctofnb 12.0 ctonnb 10.0 eps 1.0 e14fac 1.0 wmin 1.5 
+CB      0.000000  -0.070000     1.992400    
+C5B     0.000000  -0.050000     2.040000    
+C5A     0.000000  -0.050000     2.040000    
+NPYL    0.000000  -0.090000     1.720000    
+N5A     0.000000  -0.200000     1.850000    
+CR      0.000000  -0.055000     2.175000   0.000000  -0.010000     1.900000    
+C=O     0.000000  -0.110000     2.000000    
+OR      0.000000  -0.152100     1.770000    
+O=C     0.000000  -0.120000     1.700000   0.000000  -0.120000     1.400000    
+HOCO    0.000000  -0.046000     0.224500    
+HCMM    0.000000  -0.022000     1.320000    
+
+

@@ -1,0 +1,73 @@
+REMARK  FOR INFORMATIONS, PLEASE CONTACT:                                             
+REMARK  ZOETE VINCENT                                                                 
+REMARK  VINCENT.ZOETE_AT_ISB-SIB.CH                                                   
+REMARK  SWISS INSTITUTE OF BIOINFORMATICS                                             
+REMARK  MOLECULAR MODELING GROUP                                                      
+REMARK  QUARTIER SORGE - BATIMENT GENOPODE                                            
+REMARK  CH-1015 LAUSANNE                                                              
+REMARK  SWITZERLAND                                                                   
+REMARK  T: +41 21 692 4082                                                            
+REMARK ****************************************************************               
+REMARK   DATE:    11/25/26     18:47:35      CREATED BY USER: vzoete                  
+ATOM      1  C5  LIG     1       4.620  10.569  19.580  1.00  0.00      LIG 
+ATOM      2  C6  LIG     1       5.644  11.457  19.829  1.00  0.00      LIG 
+ATOM      3  C7  LIG     1       6.883  10.920  20.099  1.00  0.00      LIG 
+ATOM      4  C8  LIG     1       7.106   9.554  20.123  1.00  0.00      LIG 
+ATOM      5  C9  LIG     1       6.074   8.639  19.872  1.00  0.00      LIG 
+ATOM      6  N1  LIG     1       5.666   6.390  18.945  1.00  0.00      LIG 
+ATOM      7  C11 LIG     1       6.254   6.202  17.711  1.00  0.00      LIG 
+ATOM      8  C12 LIG     1       5.453   5.409  16.924  1.00  0.00      LIG 
+ATOM      9  C13 LIG     1       4.364   5.101  17.671  1.00  0.00      LIG 
+ATOM     10  C14 LIG     1       3.276   4.327  17.348  1.00  0.00      LIG 
+ATOM     11  C15 LIG     1       2.310   4.159  18.288  1.00  0.00      LIG 
+ATOM     12  C16 LIG     1       2.452   4.757  19.505  1.00  0.00      LIG 
+ATOM     13  C17 LIG     1       3.546   5.556  19.879  1.00  0.00      LIG 
+ATOM     14  C19 LIG     1       4.513   5.716  18.920  1.00  0.00      LIG 
+ATOM     15  C24 LIG     1       4.847   9.212  19.606  1.00  0.00      LIG 
+ATOM     16  C   LIG     1       4.696  12.972  15.165  1.00  0.00      LIG 
+ATOM     17  N   LIG     1       3.310  12.556  15.189  1.00  0.00      LIG 
+ATOM     18  C1  LIG     1       2.515  13.534  14.514  1.00  0.00      LIG 
+ATOM     19  C2  LIG     1       2.848  12.269  16.527  1.00  0.00      LIG 
+ATOM     20  C3  LIG     1       3.735  12.778  17.613  1.00  0.00      LIG 
+ATOM     21  C4  LIG     1       3.162  12.437  18.991  1.00  0.00      LIG 
+ATOM     22  O   LIG     1       3.348  11.070  19.302  1.00  0.00      LIG 
+ATOM     23  C10 LIG     1       6.316   7.183  19.947  1.00  0.00      LIG 
+ATOM     24  C18 LIG     1       3.530   6.109  21.191  1.00  0.00      LIG 
+ATOM     25  O1  LIG     1       2.425   6.719  21.524  1.00  0.00      LIG 
+ATOM     26  O2  LIG     1       4.413   6.163  22.216  1.00  0.00      LIG 
+ATOM     27  C20 LIG     1       5.854   5.051  15.532  1.00  0.00      LIG 
+ATOM     28  C21 LIG     1       7.295   4.665  15.559  1.00  0.00      LIG 
+ATOM     29  C22 LIG     1       8.198   5.601  16.274  1.00  0.00      LIG 
+ATOM     30  C23 LIG     1       7.528   6.659  17.099  1.00  0.00      LIG 
+ATOM     31  H   LIG     1       4.991  13.172  14.156  1.00  0.00      LIG 
+ATOM     32  H1  LIG     1       5.309  12.193  15.568  1.00  0.00      LIG 
+ATOM     33  H2  LIG     1       4.813  13.858  15.754  1.00  0.00      LIG 
+ATOM     34  H3  LIG     1       3.216  11.672  14.689  1.00  0.00      LIG 
+ATOM     35  H4  LIG     1       2.597  14.472  15.022  1.00  0.00      LIG 
+ATOM     36  H5  LIG     1       1.492  13.220  14.508  1.00  0.00      LIG 
+ATOM     37  H6  LIG     1       2.861  13.642  13.507  1.00  0.00      LIG 
+ATOM     38  H7  LIG     1       2.767  11.208  16.632  1.00  0.00      LIG 
+ATOM     39  H8  LIG     1       1.912  12.775  16.639  1.00  0.00      LIG 
+ATOM     40  H9  LIG     1       3.825  13.840  17.524  1.00  0.00      LIG 
+ATOM     41  H10 LIG     1       4.694  12.312  17.517  1.00  0.00      LIG 
+ATOM     42  H11 LIG     1       2.114  12.656  18.997  1.00  0.00      LIG 
+ATOM     43  H12 LIG     1       3.675  13.023  19.725  1.00  0.00      LIG 
+ATOM     44  H13 LIG     1       5.489  12.477  19.813  1.00  0.00      LIG 
+ATOM     45  H14 LIG     1       7.672  11.557  20.289  1.00  0.00      LIG 
+ATOM     46  H15 LIG     1       8.053   9.200  20.330  1.00  0.00      LIG 
+ATOM     47  H16 LIG     1       5.979   6.844  20.904  1.00  0.00      LIG 
+ATOM     48  H17 LIG     1       7.365   7.055  19.783  1.00  0.00      LIG 
+ATOM     49  H18 LIG     1       3.195   3.887  16.418  1.00  0.00      LIG 
+ATOM     50  H19 LIG     1       1.477   3.585  18.083  1.00  0.00      LIG 
+ATOM     51  H20 LIG     1       1.704   4.612  20.201  1.00  0.00      LIG 
+ATOM     52  H21 LIG     1       5.714   5.892  14.885  1.00  0.00      LIG 
+ATOM     53  H22 LIG     1       5.256   4.242  15.167  1.00  0.00      LIG 
+ATOM     54  H23 LIG     1       7.634   4.589  14.547  1.00  0.00      LIG 
+ATOM     55  H24 LIG     1       7.341   3.743  16.101  1.00  0.00      LIG 
+ATOM     56  H25 LIG     1       8.806   6.092  15.543  1.00  0.00      LIG 
+ATOM     57  H26 LIG     1       8.748   4.999  16.968  1.00  0.00      LIG 
+ATOM     58  H27 LIG     1       7.321   7.501  16.471  1.00  0.00      LIG 
+ATOM     59  H28 LIG     1       8.193   6.910  17.899  1.00  0.00      LIG 
+ATOM     60  H29 LIG     1       4.050   8.585  19.414  1.00  0.00      LIG 
+TER      61      LIG      1
+END
