@@ -1,0 +1,453 @@
+2026-11-18 06:01:32,256 - INFO - Run log → ../../../Urgent_project/Project4/silicodock/result_top18/dock_20261118_060132.log.txt
+2026-11-18 06:01:32,256 - INFO - Output directory: /mnt/c/Users/ADMIN/Desktop/SilicoScientia/AI_Docking_tool/RigiDiff/src_v8/../../../Urgent_project/Project4/silicodock/result_top18
+2026-11-18 06:01:33,774 - INFO - Compute device: cuda  (torch threads=10)
+2026-11-18 06:01:33,854 - INFO - Loading diffusion model …
+2026-11-18 06:01:35,174 - INFO - v8 pose model loaded: ../models_v8_full/posenet_v8.pt  (epoch 27)
+2026-11-18 06:01:35,176 - INFO - Model ready.
+2026-11-18 06:01:35,223 - INFO - protein_cleaner: no hetero groups to strip in clean_2nnq.pdb — already protein-only.
+2026-11-18 06:01:35,256 - INFO - protein_cleaner: cleaned receptor written -> ../../../Urgent_project/Project4/silicodock/result_top18/clean_2nnq_clean.pdb
+2026-11-18 06:01:35,311 - INFO - Protein: ../../../Urgent_project/Project4/clean_2nnq.pdb  (cleaned -> ../../../Urgent_project/Project4/silicodock/result_top18/clean_2nnq_clean.pdb)  (1014 atoms)
+2026-11-18 06:01:35,313 - INFO - Grid   : [ 4.16  7.81 18.63]  |  pocket: 590 atoms (r=15.0 Å)  element distribution: C=378, N=100, O=108, S=4
+2026-11-18 06:01:35,334 - INFO - Input: multi-ligand SDF 'top18_2NNQ_plants.sdf' — splitting …
+2026-11-18 06:01:35,479 - INFO - split_sdf_file: wrote 18 ligand file(s) from 'top18_2NNQ_plants.sdf' → ../../../Urgent_project/Project4/silicodock/result_top18/split_ligands
+2026-11-18 06:01:35,480 - INFO -   → 18 individual ligand file(s)
+2026-11-18 06:01:35,482 - INFO - 
+Docking 18 ligand(s) from multi-ligand SDF 'top18_2NNQ_plants.sdf' (18 molecules):
+2026-11-18 06:01:35,483 - INFO -   R117_entry_00021_conf_01.sdf
+2026-11-18 06:01:35,485 - INFO -   R115_entry_00019_conf_01.sdf
+2026-11-18 06:01:35,487 - INFO -   R74_entry_00017_conf_01.sdf
+2026-11-18 06:01:35,488 - INFO -   R141_entry_00006_conf_01.sdf
+2026-11-18 06:01:35,490 - INFO -   R22_entry_00016_conf_01.sdf
+2026-11-18 06:01:35,491 - INFO -   R71_entry_00014_conf_01.sdf
+2026-11-18 06:01:35,493 - INFO -   R137_entry_00001_conf_01.sdf
+2026-11-18 06:01:35,494 - INFO -   R133_entry_00018_conf_01.sdf
+2026-11-18 06:01:35,495 - INFO -   R100_entry_00003_conf_01.sdf
+2026-11-18 06:01:35,496 - INFO -   R126_entry_00010_conf_01.sdf
+2026-11-18 06:01:35,497 - INFO -   R1_entry_00001_conf_01.sdf
+2026-11-18 06:01:35,498 - INFO -   R128_entry_00012_conf_01.sdf
+2026-11-18 06:01:35,499 - INFO -   R96_entry_00020_conf_01.sdf
+2026-11-18 06:01:35,500 - INFO -   R110_entry_00014_conf_01.sdf
+2026-11-18 06:01:35,502 - INFO -   R35_entry_00009_conf_01.sdf
+2026-11-18 06:01:35,504 - INFO -   R139_entry_00003_conf_01.sdf
+2026-11-18 06:01:35,505 - INFO -   R104_entry_00007_conf_01.sdf
+2026-11-18 06:01:35,506 - INFO -   R7_entry_00013_conf_01.sdf
+2026-11-18 06:01:37,204 - INFO - 
+============================================================
+2026-11-18 06:01:37,205 - INFO - Docking: R117_entry_00021_conf_01.sdf
+2026-11-18 06:01:37,207 - INFO - Out dir: ../../../Urgent_project/Project4/silicodock/result_top18/R117_entry_00021_conf_01
+2026-11-18 06:01:37,208 - INFO - ============================================================
+2026-11-18 06:01:37,269 - INFO - Auto-pocket: radius=14.2 Å  →  526 pocket atoms
+2026-11-18 06:01:37,270 - INFO - Ligand size: 60 atoms, reach=6.2 Å, Rg=4.2 Å  →  max_com_shift=5.3 Å (auto), max_grid_dist=6.3 Å (auto)
+2026-11-18 06:01:38,126 - INFO - v8 pose model attached (526 pocket atoms, 16 flow steps)
+2026-11-18 06:01:38,127 - INFO - Sampling mode: FLEXIBLE LIGAND on cuda: 8 rotatable bond(s); 64 trajectories per round, 200 refinement steps, at most 3 round(s)
+2026-11-18 06:01:38,138 - INFO -   Sampling batch of 9 pose(s) (0/9 passing so far) …
+2026-11-18 06:01:44,096 - INFO -     Pose 01 SAVED -> pose_01.sdf — min_prot_dist=2.062 A  grid_dist=1.65 A  buried=0.92  clashes=0  tight=1  internal_dev=0.6821 A  [6s]
+2026-11-18 06:01:44,102 - INFO -     Pose 02 SAVED -> pose_02.sdf — min_prot_dist=2.033 A  grid_dist=1.45 A  buried=0.88  clashes=0  tight=0  internal_dev=0.7148 A  [6s]
+2026-11-18 06:01:44,110 - INFO -     Pose 03 SAVED -> pose_03.sdf — min_prot_dist=2.046 A  grid_dist=2.26 A  buried=0.80  clashes=0  tight=1  internal_dev=0.9777 A  [6s]
+2026-11-18 06:01:44,116 - INFO -     Pose 04 SAVED -> pose_04.sdf — min_prot_dist=1.968 A  grid_dist=1.67 A  buried=0.88  clashes=0  tight=1  internal_dev=0.7239 A  [6s]
+2026-11-18 06:01:44,124 - INFO -     Pose 05 SAVED -> pose_05.sdf — min_prot_dist=2.059 A  grid_dist=1.42 A  buried=0.83  clashes=0  tight=0  internal_dev=1.0965 A  [6s]
+2026-11-18 06:01:44,132 - INFO -     Pose 06 SAVED -> pose_06.sdf — min_prot_dist=1.960 A  grid_dist=1.83 A  buried=0.80  clashes=0  tight=1  internal_dev=0.7492 A  [6s]
+2026-11-18 06:01:44,138 - INFO -     Pose 07 SAVED -> pose_07.sdf — min_prot_dist=2.070 A  grid_dist=1.93 A  buried=0.88  clashes=0  tight=4  internal_dev=1.1270 A  [6s]
+2026-11-18 06:01:44,145 - INFO -     Pose 08 SAVED -> pose_08.sdf — min_prot_dist=2.185 A  grid_dist=1.76 A  buried=0.83  clashes=0  tight=0  internal_dev=0.6588 A  [6s]
+2026-11-18 06:01:44,151 - INFO -     Pose 09 SAVED -> pose_09.sdf — min_prot_dist=2.112 A  grid_dist=1.26 A  buried=0.82  clashes=0  tight=2  internal_dev=1.1488 A  [6s]
+2026-11-18 06:01:44,153 - INFO - Round finished: 64 trajectory(ies) refined, 9/9 accepted.
+2026-11-18 06:01:44,155 - INFO - Sampling complete in 6.0s  |  9/9 pose(s) returned  |  9 sampled  |  9 passing >= 1.80 A, 0 flagged  |  mean burial 0.85
+2026-11-18 06:01:44,156 - INFO - Saved 9 pose(s) → ../../../Urgent_project/Project4/silicodock/result_top18/R117_entry_00021_conf_01
+2026-11-18 06:01:44,157 - INFO - 
+============================================================
+2026-11-18 06:01:44,159 - INFO - Docking: R115_entry_00019_conf_01.sdf
+2026-11-18 06:01:44,159 - INFO - Out dir: ../../../Urgent_project/Project4/silicodock/result_top18/R115_entry_00019_conf_01
+2026-11-18 06:01:44,160 - INFO - ============================================================
+2026-11-18 06:01:44,179 - INFO - Auto-pocket: radius=14.2 Å  →  524 pocket atoms
+2026-11-18 06:01:44,180 - INFO - Ligand size: 64 atoms, reach=6.2 Å, Rg=4.2 Å  →  max_com_shift=5.3 Å (auto), max_grid_dist=6.3 Å (auto)
+2026-11-18 06:01:44,201 - INFO - v8 pose model attached (524 pocket atoms, 16 flow steps)
+2026-11-18 06:01:44,202 - INFO - Sampling mode: FLEXIBLE LIGAND on cuda: 6 rotatable bond(s); 64 trajectories per round, 200 refinement steps, at most 3 round(s)
+2026-11-18 06:01:44,212 - INFO -   Sampling batch of 9 pose(s) (0/9 passing so far) …
+2026-11-18 06:01:48,905 - INFO -     Pose 01 SAVED -> pose_01.sdf — min_prot_dist=2.025 A  grid_dist=2.45 A  buried=0.88  clashes=0  tight=0  internal_dev=0.8421 A  [5s]
+2026-11-18 06:01:48,914 - INFO -     Pose 02 SAVED -> pose_02.sdf — min_prot_dist=1.916 A  grid_dist=1.02 A  buried=0.83  clashes=0  tight=0  internal_dev=0.6606 A  [5s]
+2026-11-18 06:01:48,926 - INFO -     Pose 03 SAVED -> pose_03.sdf — min_prot_dist=2.116 A  grid_dist=2.17 A  buried=0.80  clashes=0  tight=0  internal_dev=0.3967 A  [5s]
+2026-11-18 06:01:48,935 - INFO -     Pose 04 SAVED -> pose_04.sdf — min_prot_dist=2.076 A  grid_dist=0.84 A  buried=0.86  clashes=0  tight=2  internal_dev=0.8732 A  [5s]
+2026-11-18 06:01:48,944 - INFO -     Pose 05 SAVED -> pose_05.sdf — min_prot_dist=1.939 A  grid_dist=2.00 A  buried=0.83  clashes=0  tight=0  internal_dev=0.6667 A  [5s]
+2026-11-18 06:01:48,955 - INFO -     Pose 06 SAVED -> pose_06.sdf — min_prot_dist=2.260 A  grid_dist=1.19 A  buried=0.81  clashes=0  tight=0  internal_dev=0.6713 A  [5s]
+2026-11-18 06:01:48,963 - INFO -     Pose 07 SAVED -> pose_07.sdf — min_prot_dist=2.123 A  grid_dist=0.35 A  buried=0.80  clashes=0  tight=0  internal_dev=0.7506 A  [5s]
+2026-11-18 06:01:48,972 - INFO -     Pose 08 SAVED -> pose_08.sdf — min_prot_dist=2.108 A  grid_dist=1.26 A  buried=0.77  clashes=0  tight=0  internal_dev=0.5438 A  [5s]
+2026-11-18 06:01:48,982 - INFO -     Pose 09 SAVED -> pose_09.sdf — min_prot_dist=2.003 A  grid_dist=1.16 A  buried=0.77  clashes=0  tight=3  internal_dev=0.9784 A  [5s]
+2026-11-18 06:01:48,984 - INFO - Round finished: 64 trajectory(ies) refined, 9/9 accepted.
+2026-11-18 06:01:48,988 - INFO - Sampling complete in 4.8s  |  9/9 pose(s) returned  |  10 sampled  |  9 passing >= 1.80 A, 0 flagged  |  mean burial 0.81
+2026-11-18 06:01:48,989 - INFO - Saved 9 pose(s) → ../../../Urgent_project/Project4/silicodock/result_top18/R115_entry_00019_conf_01
+2026-11-18 06:01:48,990 - INFO - 
+============================================================
+2026-11-18 06:01:48,991 - INFO - Docking: R74_entry_00017_conf_01.sdf
+2026-11-18 06:01:48,992 - INFO - Out dir: ../../../Urgent_project/Project4/silicodock/result_top18/R74_entry_00017_conf_01
+2026-11-18 06:01:48,993 - INFO - ============================================================
+2026-11-18 06:01:49,023 - INFO - Auto-pocket: radius=14.5 Å  →  547 pocket atoms
+2026-11-18 06:01:49,025 - INFO - Ligand size: 58 atoms, reach=6.5 Å, Rg=4.1 Å  →  max_com_shift=5.4 Å (auto), max_grid_dist=6.4 Å (auto)
+2026-11-18 06:01:49,054 - INFO - v8 pose model attached (547 pocket atoms, 16 flow steps)
+2026-11-18 06:01:49,055 - INFO - Sampling mode: FLEXIBLE LIGAND on cuda: 5 rotatable bond(s); 64 trajectories per round, 200 refinement steps, at most 3 round(s)
+2026-11-18 06:01:49,062 - INFO -   Sampling batch of 9 pose(s) (0/9 passing so far) …
+2026-11-18 06:01:53,604 - INFO -     Pose 01 SAVED -> pose_01.sdf — min_prot_dist=2.265 A  grid_dist=1.23 A  buried=0.78  clashes=0  tight=0  internal_dev=0.8790 A  [5s]
+2026-11-18 06:01:53,614 - INFO -     Pose 02 SAVED -> pose_02.sdf — min_prot_dist=1.977 A  grid_dist=0.90 A  buried=0.84  clashes=0  tight=0  internal_dev=0.7690 A  [5s]
+2026-11-18 06:01:53,625 - INFO -     Pose 03 SAVED -> pose_03.sdf — min_prot_dist=2.089 A  grid_dist=1.59 A  buried=0.81  clashes=0  tight=0  internal_dev=0.6880 A  [5s]
+2026-11-18 06:01:53,634 - INFO -     Pose 04 SAVED -> pose_04.sdf — min_prot_dist=2.122 A  grid_dist=1.74 A  buried=0.86  clashes=0  tight=3  internal_dev=0.7029 A  [5s]
+2026-11-18 06:01:53,644 - INFO -     Pose 05 SAVED -> pose_05.sdf — min_prot_dist=2.018 A  grid_dist=2.04 A  buried=0.81  clashes=0  tight=2  internal_dev=0.7284 A  [5s]
+2026-11-18 06:01:53,652 - INFO -     Pose 06 SAVED -> pose_06.sdf — min_prot_dist=2.198 A  grid_dist=0.93 A  buried=0.79  clashes=0  tight=0  internal_dev=0.5330 A  [5s]
+2026-11-18 06:01:53,663 - INFO -     Pose 07 SAVED -> pose_07.sdf — min_prot_dist=2.024 A  grid_dist=1.48 A  buried=0.83  clashes=0  tight=1  internal_dev=0.4381 A  [5s]
+2026-11-18 06:01:53,671 - INFO -     Pose 08 SAVED -> pose_08.sdf — min_prot_dist=2.101 A  grid_dist=1.47 A  buried=0.79  clashes=0  tight=2  internal_dev=0.6490 A  [5s]
+2026-11-18 06:01:53,678 - INFO -     Pose 09 SAVED -> pose_09.sdf — min_prot_dist=2.196 A  grid_dist=1.61 A  buried=0.79  clashes=0  tight=1  internal_dev=0.6585 A  [5s]
+2026-11-18 06:01:53,679 - INFO - Round finished: 64 trajectory(ies) refined, 9/9 accepted.
+2026-11-18 06:01:53,681 - INFO - Sampling complete in 4.6s  |  9/9 pose(s) returned  |  10 sampled  |  9 passing >= 1.80 A, 0 flagged  |  mean burial 0.81
+2026-11-18 06:01:53,683 - INFO - Saved 9 pose(s) → ../../../Urgent_project/Project4/silicodock/result_top18/R74_entry_00017_conf_01
+2026-11-18 06:01:53,684 - INFO - 
+============================================================
+2026-11-18 06:01:53,685 - INFO - Docking: R141_entry_00006_conf_01.sdf
+2026-11-18 06:01:53,687 - INFO - Out dir: ../../../Urgent_project/Project4/silicodock/result_top18/R141_entry_00006_conf_01
+2026-11-18 06:01:53,688 - INFO - ============================================================
+2026-11-18 06:01:53,723 - INFO - Auto-pocket: radius=15.2 Å  →  604 pocket atoms
+2026-11-18 06:01:53,725 - INFO - Ligand size: 57 atoms, reach=7.2 Å, Rg=4.3 Å  →  max_com_shift=5.7 Å (auto), max_grid_dist=6.7 Å (auto)
+2026-11-18 06:01:53,762 - INFO - v8 pose model attached (604 pocket atoms, 16 flow steps)
+2026-11-18 06:01:53,764 - INFO - Sampling mode: FLEXIBLE LIGAND on cuda: 5 rotatable bond(s); 64 trajectories per round, 200 refinement steps, at most 3 round(s)
+2026-11-18 06:01:53,769 - INFO -   Sampling batch of 9 pose(s) (0/9 passing so far) …
+2026-11-18 06:01:58,224 - INFO -     Pose 01 SAVED -> pose_01.sdf — min_prot_dist=2.085 A  grid_dist=1.64 A  buried=0.84  clashes=0  tight=1  internal_dev=0.6873 A  [4s]
+2026-11-18 06:01:58,233 - INFO -     Pose 02 SAVED -> pose_02.sdf — min_prot_dist=2.018 A  grid_dist=1.65 A  buried=0.82  clashes=0  tight=1  internal_dev=0.6195 A  [4s]
+2026-11-18 06:01:58,243 - INFO -     Pose 03 SAVED -> pose_03.sdf — min_prot_dist=2.163 A  grid_dist=2.37 A  buried=0.84  clashes=0  tight=0  internal_dev=0.7066 A  [4s]
+2026-11-18 06:01:58,252 - INFO -     Pose 04 SAVED -> pose_04.sdf — min_prot_dist=1.956 A  grid_dist=1.75 A  buried=0.79  clashes=0  tight=2  internal_dev=0.6760 A  [4s]
+2026-11-18 06:01:58,262 - INFO -     Pose 05 SAVED -> pose_05.sdf — min_prot_dist=2.104 A  grid_dist=2.14 A  buried=0.82  clashes=0  tight=1  internal_dev=0.5271 A  [4s]
+2026-11-18 06:01:58,268 - INFO -     Pose 06 SAVED -> pose_06.sdf — min_prot_dist=2.114 A  grid_dist=2.20 A  buried=0.75  clashes=0  tight=0  internal_dev=0.6727 A  [5s]
+2026-11-18 06:01:58,278 - INFO -     Pose 07 SAVED -> pose_07.sdf — min_prot_dist=2.158 A  grid_dist=1.49 A  buried=0.70  clashes=0  tight=0  internal_dev=0.1443 A  [5s]
+2026-11-18 06:01:58,286 - INFO -     Pose 08 SAVED -> pose_08.sdf — min_prot_dist=1.963 A  grid_dist=1.88 A  buried=0.81  clashes=0  tight=0  internal_dev=0.6388 A  [5s]
+2026-11-18 06:01:58,294 - INFO -     Pose 09 SAVED -> pose_09.sdf — min_prot_dist=2.072 A  grid_dist=1.52 A  buried=0.77  clashes=0  tight=1  internal_dev=0.8923 A  [5s]
+2026-11-18 06:01:58,295 - INFO - Round finished: 64 trajectory(ies) refined, 9/9 accepted.
+2026-11-18 06:01:58,296 - INFO - Sampling complete in 4.5s  |  9/9 pose(s) returned  |  10 sampled  |  9 passing >= 1.80 A, 0 flagged  |  mean burial 0.80
+2026-11-18 06:01:58,297 - INFO - Saved 9 pose(s) → ../../../Urgent_project/Project4/silicodock/result_top18/R141_entry_00006_conf_01
+2026-11-18 06:01:58,298 - INFO - 
+============================================================
+2026-11-18 06:01:58,299 - INFO - Docking: R22_entry_00016_conf_01.sdf
+2026-11-18 06:01:58,300 - INFO - Out dir: ../../../Urgent_project/Project4/silicodock/result_top18/R22_entry_00016_conf_01
+2026-11-18 06:01:58,301 - INFO - ============================================================
+2026-11-18 06:01:58,323 - INFO - Auto-pocket: radius=14.9 Å  →  584 pocket atoms
+2026-11-18 06:01:58,325 - INFO - Ligand size: 61 atoms, reach=6.9 Å, Rg=4.7 Å  →  max_com_shift=5.6 Å (auto), max_grid_dist=6.6 Å (auto)
+2026-11-18 06:01:58,361 - INFO - v8 pose model attached (584 pocket atoms, 16 flow steps)
+2026-11-18 06:01:58,363 - INFO - Sampling mode: FLEXIBLE LIGAND on cuda: 5 rotatable bond(s); 64 trajectories per round, 200 refinement steps, at most 3 round(s)
+2026-11-18 06:01:58,369 - INFO -   Sampling batch of 9 pose(s) (0/9 passing so far) …
+2026-11-18 06:02:03,103 - INFO -     Pose 01 SAVED -> pose_01.sdf — min_prot_dist=1.966 A  grid_dist=1.19 A  buried=0.90  clashes=0  tight=1  internal_dev=0.8040 A  [5s]
+2026-11-18 06:02:03,111 - INFO -     Pose 02 SAVED -> pose_02.sdf — min_prot_dist=2.025 A  grid_dist=0.85 A  buried=0.85  clashes=0  tight=1  internal_dev=0.8131 A  [5s]
+2026-11-18 06:02:03,121 - INFO -     Pose 03 SAVED -> pose_03.sdf — min_prot_dist=1.953 A  grid_dist=2.07 A  buried=0.90  clashes=0  tight=1  internal_dev=0.9776 A  [5s]
+2026-11-18 06:02:03,132 - INFO -     Pose 04 SAVED -> pose_04.sdf — min_prot_dist=2.193 A  grid_dist=1.40 A  buried=0.90  clashes=0  tight=1  internal_dev=0.6656 A  [5s]
+2026-11-18 06:02:03,141 - INFO -     Pose 05 SAVED -> pose_05.sdf — min_prot_dist=2.121 A  grid_dist=1.96 A  buried=0.87  clashes=0  tight=0  internal_dev=0.5327 A  [5s]
+2026-11-18 06:02:03,149 - INFO -     Pose 06 SAVED -> pose_06.sdf — min_prot_dist=2.105 A  grid_dist=1.94 A  buried=0.84  clashes=0  tight=3  internal_dev=0.5630 A  [5s]
+2026-11-18 06:02:03,158 - INFO -     Pose 07 SAVED -> pose_07.sdf — min_prot_dist=1.998 A  grid_dist=1.50 A  buried=0.80  clashes=0  tight=1  internal_dev=0.5913 A  [5s]
+2026-11-18 06:02:03,165 - INFO -     Pose 08 SAVED -> pose_08.sdf — min_prot_dist=2.245 A  grid_dist=2.34 A  buried=0.80  clashes=0  tight=0  internal_dev=0.6209 A  [5s]
+2026-11-18 06:02:03,174 - INFO -     Pose 09 SAVED -> pose_09.sdf — min_prot_dist=1.940 A  grid_dist=0.60 A  buried=0.79  clashes=0  tight=1  internal_dev=0.8631 A  [5s]
+2026-11-18 06:02:03,176 - INFO - Round finished: 64 trajectory(ies) refined, 9/9 accepted.
+2026-11-18 06:02:03,179 - INFO - Sampling complete in 4.8s  |  9/9 pose(s) returned  |  9 sampled  |  9 passing >= 1.80 A, 0 flagged  |  mean burial 0.85
+2026-11-18 06:02:03,180 - INFO - Saved 9 pose(s) → ../../../Urgent_project/Project4/silicodock/result_top18/R22_entry_00016_conf_01
+2026-11-18 06:02:03,182 - INFO - 
+============================================================
+2026-11-18 06:02:03,183 - INFO - Docking: R71_entry_00014_conf_01.sdf
+2026-11-18 06:02:03,184 - INFO - Out dir: ../../../Urgent_project/Project4/silicodock/result_top18/R71_entry_00014_conf_01
+2026-11-18 06:02:03,185 - INFO - ============================================================
+2026-11-18 06:02:03,209 - INFO - Auto-pocket: radius=14.4 Å  →  535 pocket atoms
+2026-11-18 06:02:03,210 - INFO - Ligand size: 53 atoms, reach=6.4 Å, Rg=4.2 Å  →  max_com_shift=5.4 Å (auto), max_grid_dist=6.4 Å (auto)
+2026-11-18 06:02:03,243 - INFO - v8 pose model attached (535 pocket atoms, 16 flow steps)
+2026-11-18 06:02:03,244 - INFO - Sampling mode: FLEXIBLE LIGAND on cuda: 5 rotatable bond(s); 64 trajectories per round, 200 refinement steps, at most 3 round(s)
+2026-11-18 06:02:03,258 - INFO -   Sampling batch of 9 pose(s) (0/9 passing so far) …
+2026-11-18 06:02:07,768 - INFO -     Pose 01 SAVED -> pose_01.sdf — min_prot_dist=2.069 A  grid_dist=1.67 A  buried=0.79  clashes=0  tight=0  internal_dev=0.5330 A  [5s]
+2026-11-18 06:02:07,777 - INFO -     Pose 02 SAVED -> pose_02.sdf — min_prot_dist=2.120 A  grid_dist=1.12 A  buried=0.87  clashes=0  tight=0  internal_dev=0.6480 A  [5s]
+2026-11-18 06:02:07,787 - INFO -     Pose 03 SAVED -> pose_03.sdf — min_prot_dist=2.137 A  grid_dist=1.73 A  buried=0.83  clashes=0  tight=1  internal_dev=0.6590 A  [5s]
+2026-11-18 06:02:07,795 - INFO -     Pose 04 SAVED -> pose_04.sdf — min_prot_dist=2.249 A  grid_dist=1.78 A  buried=0.89  clashes=0  tight=0  internal_dev=0.5495 A  [5s]
+2026-11-18 06:02:07,805 - INFO -     Pose 05 SAVED -> pose_05.sdf — min_prot_dist=2.123 A  grid_dist=1.58 A  buried=0.85  clashes=0  tight=1  internal_dev=0.7558 A  [5s]
+2026-11-18 06:02:07,813 - INFO -     Pose 06 SAVED -> pose_06.sdf — min_prot_dist=2.043 A  grid_dist=1.91 A  buried=0.77  clashes=0  tight=0  internal_dev=0.6116 A  [5s]
+2026-11-18 06:02:07,821 - INFO -     Pose 07 SAVED -> pose_07.sdf — min_prot_dist=2.106 A  grid_dist=3.27 A  buried=0.83  clashes=0  tight=1  internal_dev=0.4780 A  [5s]
+2026-11-18 06:02:07,829 - INFO -     Pose 08 SAVED -> pose_08.sdf — min_prot_dist=2.036 A  grid_dist=1.15 A  buried=0.89  clashes=0  tight=0  internal_dev=0.7939 A  [5s]
+2026-11-18 06:02:07,841 - INFO -     Pose 09 SAVED -> pose_09.sdf — min_prot_dist=2.163 A  grid_dist=1.47 A  buried=0.87  clashes=0  tight=0  internal_dev=0.5443 A  [5s]
+2026-11-18 06:02:07,842 - INFO - Round finished: 64 trajectory(ies) refined, 9/9 accepted.
+2026-11-18 06:02:07,845 - INFO - Sampling complete in 4.6s  |  9/9 pose(s) returned  |  9 sampled  |  9 passing >= 1.80 A, 0 flagged  |  mean burial 0.84
+2026-11-18 06:02:07,846 - INFO - Saved 9 pose(s) → ../../../Urgent_project/Project4/silicodock/result_top18/R71_entry_00014_conf_01
+2026-11-18 06:02:07,847 - INFO - 
+============================================================
+2026-11-18 06:02:07,848 - INFO - Docking: R137_entry_00001_conf_01.sdf
+2026-11-18 06:02:07,849 - INFO - Out dir: ../../../Urgent_project/Project4/silicodock/result_top18/R137_entry_00001_conf_01
+2026-11-18 06:02:07,851 - INFO - ============================================================
+2026-11-18 06:02:07,877 - INFO - Auto-pocket: radius=14.0 Å  →  498 pocket atoms
+2026-11-18 06:02:07,879 - INFO - Ligand size: 47 atoms, reach=6.0 Å, Rg=3.7 Å  →  max_com_shift=5.2 Å (auto), max_grid_dist=6.2 Å (auto)
+2026-11-18 06:02:07,912 - INFO - v8 pose model attached (498 pocket atoms, 16 flow steps)
+2026-11-18 06:02:07,915 - INFO - Sampling mode: FLEXIBLE LIGAND on cuda: 4 rotatable bond(s); 64 trajectories per round, 200 refinement steps, at most 3 round(s)
+2026-11-18 06:02:07,924 - INFO -   Sampling batch of 9 pose(s) (0/9 passing so far) …
+2026-11-18 06:02:13,316 - INFO -     Pose 01 SAVED -> pose_01.sdf — min_prot_dist=2.072 A  grid_dist=3.20 A  buried=0.94  clashes=0  tight=0  internal_dev=0.5597 A  [5s]
+2026-11-18 06:02:13,325 - INFO -     Pose 02 SAVED -> pose_02.sdf — min_prot_dist=2.145 A  grid_dist=2.19 A  buried=0.94  clashes=0  tight=1  internal_dev=0.5771 A  [5s]
+2026-11-18 06:02:13,334 - INFO -     Pose 03 SAVED -> pose_03.sdf — min_prot_dist=2.095 A  grid_dist=1.74 A  buried=0.87  clashes=0  tight=0  internal_dev=0.5157 A  [5s]
+2026-11-18 06:02:13,342 - INFO -     Pose 04 SAVED -> pose_04.sdf — min_prot_dist=2.084 A  grid_dist=1.58 A  buried=0.83  clashes=0  tight=2  internal_dev=0.5264 A  [5s]
+2026-11-18 06:02:13,350 - INFO -     Pose 05 SAVED -> pose_05.sdf — min_prot_dist=2.073 A  grid_dist=2.63 A  buried=0.85  clashes=0  tight=1  internal_dev=0.5584 A  [5s]
+2026-11-18 06:02:13,356 - INFO -     Pose 06 SAVED -> pose_06.sdf — min_prot_dist=1.968 A  grid_dist=1.41 A  buried=0.77  clashes=0  tight=0  internal_dev=0.5699 A  [5s]
+2026-11-18 06:02:13,364 - INFO -     Pose 07 SAVED -> pose_07.sdf — min_prot_dist=2.267 A  grid_dist=1.01 A  buried=0.87  clashes=0  tight=0  internal_dev=0.5260 A  [5s]
+2026-11-18 06:02:13,372 - INFO -     Pose 08 SAVED -> pose_08.sdf — min_prot_dist=2.057 A  grid_dist=1.97 A  buried=0.81  clashes=0  tight=1  internal_dev=0.3805 A  [5s]
+2026-11-18 06:02:13,379 - INFO -     Pose 09 SAVED -> pose_09.sdf — min_prot_dist=2.096 A  grid_dist=2.42 A  buried=0.87  clashes=0  tight=1  internal_dev=0.6708 A  [5s]
+2026-11-18 06:02:13,381 - INFO - Round finished: 64 trajectory(ies) refined, 9/9 accepted.
+2026-11-18 06:02:13,383 - INFO - Sampling complete in 5.5s  |  9/9 pose(s) returned  |  10 sampled  |  9 passing >= 1.80 A, 0 flagged  |  mean burial 0.86
+2026-11-18 06:02:13,384 - INFO - Saved 9 pose(s) → ../../../Urgent_project/Project4/silicodock/result_top18/R137_entry_00001_conf_01
+2026-11-18 06:02:13,385 - INFO - 
+============================================================
+2026-11-18 06:02:13,386 - INFO - Docking: R133_entry_00018_conf_01.sdf
+2026-11-18 06:02:13,387 - INFO - Out dir: ../../../Urgent_project/Project4/silicodock/result_top18/R133_entry_00018_conf_01
+2026-11-18 06:02:13,388 - INFO - ============================================================
+2026-11-18 06:02:13,403 - INFO - Auto-pocket: radius=15.0 Å  →  593 pocket atoms
+2026-11-18 06:02:13,404 - INFO - Ligand size: 53 atoms, reach=7.0 Å, Rg=4.3 Å  →  max_com_shift=5.7 Å (auto), max_grid_dist=6.7 Å (auto)
+2026-11-18 06:02:13,446 - INFO - v8 pose model attached (593 pocket atoms, 16 flow steps)
+2026-11-18 06:02:13,448 - INFO - Sampling mode: FLEXIBLE LIGAND on cuda: 7 rotatable bond(s); 64 trajectories per round, 200 refinement steps, at most 3 round(s)
+2026-11-18 06:02:13,459 - INFO -   Sampling batch of 9 pose(s) (0/9 passing so far) …
+2026-11-18 06:02:18,225 - INFO -     Pose 01 SAVED -> pose_01.sdf — min_prot_dist=2.075 A  grid_dist=2.78 A  buried=0.89  clashes=0  tight=0  internal_dev=0.7716 A  [5s]
+2026-11-18 06:02:18,236 - INFO -     Pose 02 SAVED -> pose_02.sdf — min_prot_dist=2.062 A  grid_dist=2.95 A  buried=0.83  clashes=0  tight=1  internal_dev=0.8604 A  [5s]
+2026-11-18 06:02:18,246 - INFO -     Pose 03 SAVED -> pose_03.sdf — min_prot_dist=2.148 A  grid_dist=1.30 A  buried=0.79  clashes=0  tight=2  internal_dev=0.7501 A  [5s]
+2026-11-18 06:02:18,256 - INFO -     Pose 04 SAVED -> pose_04.sdf — min_prot_dist=2.025 A  grid_dist=1.19 A  buried=0.85  clashes=0  tight=2  internal_dev=0.7212 A  [5s]
+2026-11-18 06:02:18,264 - INFO -     Pose 05 SAVED -> pose_05.sdf — min_prot_dist=2.046 A  grid_dist=2.21 A  buried=0.89  clashes=0  tight=0  internal_dev=0.7113 A  [5s]
+2026-11-18 06:02:18,273 - INFO -     Pose 06 SAVED -> pose_06.sdf — min_prot_dist=2.067 A  grid_dist=2.26 A  buried=0.89  clashes=0  tight=1  internal_dev=0.7329 A  [5s]
+2026-11-18 06:02:18,281 - INFO -     Pose 07 SAVED -> pose_07.sdf — min_prot_dist=2.420 A  grid_dist=1.09 A  buried=0.91  clashes=0  tight=0  internal_dev=0.7916 A  [5s]
+2026-11-18 06:02:18,291 - INFO -     Pose 08 SAVED -> pose_08.sdf — min_prot_dist=2.297 A  grid_dist=1.95 A  buried=0.79  clashes=0  tight=0  internal_dev=0.6623 A  [5s]
+2026-11-18 06:02:18,301 - INFO -     Pose 09 SAVED -> pose_09.sdf — min_prot_dist=2.191 A  grid_dist=1.33 A  buried=0.85  clashes=0  tight=1  internal_dev=0.8480 A  [5s]
+2026-11-18 06:02:18,302 - INFO - Round finished: 64 trajectory(ies) refined, 9/9 accepted.
+2026-11-18 06:02:18,304 - INFO - Sampling complete in 4.9s  |  9/9 pose(s) returned  |  11 sampled  |  9 passing >= 1.80 A, 0 flagged  |  mean burial 0.85
+2026-11-18 06:02:18,305 - INFO - Saved 9 pose(s) → ../../../Urgent_project/Project4/silicodock/result_top18/R133_entry_00018_conf_01
+2026-11-18 06:02:18,306 - INFO - 
+============================================================
+2026-11-18 06:02:18,307 - INFO - Docking: R100_entry_00003_conf_01.sdf
+2026-11-18 06:02:18,308 - INFO - Out dir: ../../../Urgent_project/Project4/silicodock/result_top18/R100_entry_00003_conf_01
+2026-11-18 06:02:18,309 - INFO - ============================================================
+2026-11-18 06:02:18,333 - INFO - Auto-pocket: radius=14.2 Å  →  525 pocket atoms
+2026-11-18 06:02:18,334 - INFO - Ligand size: 49 atoms, reach=6.2 Å, Rg=3.8 Å  →  max_com_shift=5.3 Å (auto), max_grid_dist=6.3 Å (auto)
+2026-11-18 06:02:18,362 - INFO - v8 pose model attached (525 pocket atoms, 16 flow steps)
+2026-11-18 06:02:18,364 - INFO - Sampling mode: FLEXIBLE LIGAND on cuda: 6 rotatable bond(s); 64 trajectories per round, 200 refinement steps, at most 3 round(s)
+2026-11-18 06:02:18,372 - INFO -   Sampling batch of 9 pose(s) (0/9 passing so far) …
+2026-11-18 06:02:22,721 - INFO -     Pose 01 SAVED -> pose_01.sdf — min_prot_dist=1.935 A  grid_dist=2.20 A  buried=0.90  clashes=0  tight=2  internal_dev=0.5129 A  [4s]
+2026-11-18 06:02:22,729 - INFO -     Pose 02 SAVED -> pose_02.sdf — min_prot_dist=2.156 A  grid_dist=1.83 A  buried=0.88  clashes=0  tight=0  internal_dev=0.5414 A  [4s]
+2026-11-18 06:02:22,740 - INFO -     Pose 03 SAVED -> pose_03.sdf — min_prot_dist=2.174 A  grid_dist=3.28 A  buried=0.86  clashes=0  tight=0  internal_dev=0.5478 A  [4s]
+2026-11-18 06:02:22,748 - INFO -     Pose 04 SAVED -> pose_04.sdf — min_prot_dist=2.216 A  grid_dist=1.67 A  buried=0.78  clashes=0  tight=0  internal_dev=0.5837 A  [4s]
+2026-11-18 06:02:22,759 - INFO -     Pose 05 SAVED -> pose_05.sdf — min_prot_dist=2.080 A  grid_dist=1.33 A  buried=0.88  clashes=0  tight=0  internal_dev=0.4612 A  [4s]
+2026-11-18 06:02:22,766 - INFO -     Pose 06 SAVED -> pose_06.sdf — min_prot_dist=2.064 A  grid_dist=2.14 A  buried=0.88  clashes=0  tight=0  internal_dev=0.5334 A  [4s]
+2026-11-18 06:02:22,777 - INFO -     Pose 07 SAVED -> pose_07.sdf — min_prot_dist=2.100 A  grid_dist=1.69 A  buried=0.82  clashes=0  tight=1  internal_dev=0.5233 A  [4s]
+2026-11-18 06:02:22,787 - INFO -     Pose 08 SAVED -> pose_08.sdf — min_prot_dist=1.933 A  grid_dist=1.54 A  buried=0.86  clashes=0  tight=1  internal_dev=0.3954 A  [4s]
+2026-11-18 06:02:22,794 - INFO -     Pose 09 SAVED -> pose_09.sdf — min_prot_dist=1.915 A  grid_dist=1.31 A  buried=0.78  clashes=0  tight=2  internal_dev=0.4629 A  [4s]
+2026-11-18 06:02:22,795 - INFO - Round finished: 64 trajectory(ies) refined, 9/9 accepted.
+2026-11-18 06:02:22,799 - INFO - Sampling complete in 4.4s  |  9/9 pose(s) returned  |  9 sampled  |  9 passing >= 1.80 A, 0 flagged  |  mean burial 0.85
+2026-11-18 06:02:22,800 - INFO - Saved 9 pose(s) → ../../../Urgent_project/Project4/silicodock/result_top18/R100_entry_00003_conf_01
+2026-11-18 06:02:22,802 - INFO - 
+============================================================
+2026-11-18 06:02:22,803 - INFO - Docking: R126_entry_00010_conf_01.sdf
+2026-11-18 06:02:22,804 - INFO - Out dir: ../../../Urgent_project/Project4/silicodock/result_top18/R126_entry_00010_conf_01
+2026-11-18 06:02:22,806 - INFO - ============================================================
+2026-11-18 06:02:22,846 - INFO - Auto-pocket: radius=15.6 Å  →  646 pocket atoms
+2026-11-18 06:02:22,848 - INFO - Ligand size: 53 atoms, reach=7.6 Å, Rg=4.3 Å  →  max_com_shift=5.9 Å (auto), max_grid_dist=6.9 Å (auto)
+2026-11-18 06:02:22,886 - INFO - v8 pose model attached (646 pocket atoms, 16 flow steps)
+2026-11-18 06:02:22,888 - INFO - Sampling mode: FLEXIBLE LIGAND on cuda: 7 rotatable bond(s); 64 trajectories per round, 200 refinement steps, at most 3 round(s)
+2026-11-18 06:02:22,896 - INFO -   Sampling batch of 9 pose(s) (0/9 passing so far) …
+2026-11-18 06:02:27,903 - INFO -     Pose 01 SAVED -> pose_01.sdf — min_prot_dist=2.045 A  grid_dist=2.86 A  buried=0.91  clashes=0  tight=1  internal_dev=0.7777 A  [5s]
+2026-11-18 06:02:27,911 - INFO -     Pose 02 SAVED -> pose_02.sdf — min_prot_dist=2.101 A  grid_dist=1.96 A  buried=0.87  clashes=0  tight=0  internal_dev=0.9133 A  [5s]
+2026-11-18 06:02:27,923 - INFO -     Pose 03 SAVED -> pose_03.sdf — min_prot_dist=2.157 A  grid_dist=2.05 A  buried=0.92  clashes=0  tight=1  internal_dev=0.8356 A  [5s]
+2026-11-18 06:02:27,932 - INFO -     Pose 04 SAVED -> pose_04.sdf — min_prot_dist=2.052 A  grid_dist=2.51 A  buried=0.87  clashes=0  tight=0  internal_dev=0.7512 A  [5s]
+2026-11-18 06:02:27,941 - INFO -     Pose 05 SAVED -> pose_05.sdf — min_prot_dist=2.052 A  grid_dist=1.32 A  buried=0.85  clashes=0  tight=1  internal_dev=0.8980 A  [5s]
+2026-11-18 06:02:27,949 - INFO -     Pose 06 SAVED -> pose_06.sdf — min_prot_dist=2.035 A  grid_dist=1.12 A  buried=0.81  clashes=0  tight=0  internal_dev=0.7718 A  [5s]
+2026-11-18 06:02:27,958 - INFO -     Pose 07 SAVED -> pose_07.sdf — min_prot_dist=2.136 A  grid_dist=1.27 A  buried=0.85  clashes=0  tight=0  internal_dev=0.7554 A  [5s]
+2026-11-18 06:02:27,965 - INFO -     Pose 08 SAVED -> pose_08.sdf — min_prot_dist=2.171 A  grid_dist=1.05 A  buried=0.83  clashes=0  tight=0  internal_dev=0.7572 A  [5s]
+2026-11-18 06:02:27,973 - INFO -     Pose 09 SAVED -> pose_09.sdf — min_prot_dist=1.955 A  grid_dist=2.87 A  buried=0.81  clashes=0  tight=0  internal_dev=0.9448 A  [5s]
+2026-11-18 06:02:27,973 - INFO - Round finished: 64 trajectory(ies) refined, 9/9 accepted.
+2026-11-18 06:02:27,975 - INFO - Sampling complete in 5.1s  |  9/9 pose(s) returned  |  9 sampled  |  9 passing >= 1.80 A, 0 flagged  |  mean burial 0.86
+2026-11-18 06:02:27,976 - INFO - Saved 9 pose(s) → ../../../Urgent_project/Project4/silicodock/result_top18/R126_entry_00010_conf_01
+2026-11-18 06:02:27,977 - INFO - 
+============================================================
+2026-11-18 06:02:27,979 - INFO - Docking: R1_entry_00001_conf_01.sdf
+2026-11-18 06:02:27,980 - INFO - Out dir: ../../../Urgent_project/Project4/silicodock/result_top18/R1_entry_00001_conf_01
+2026-11-18 06:02:27,981 - INFO - ============================================================
+2026-11-18 06:02:28,004 - INFO - Auto-pocket: radius=13.9 Å  →  494 pocket atoms
+2026-11-18 06:02:28,006 - INFO - Ligand size: 56 atoms, reach=5.9 Å, Rg=4.0 Å  →  max_com_shift=5.2 Å (auto), max_grid_dist=6.2 Å (auto)
+2026-11-18 06:02:28,034 - INFO - v8 pose model attached (494 pocket atoms, 16 flow steps)
+2026-11-18 06:02:28,036 - INFO - Sampling mode: FLEXIBLE LIGAND on cuda: 5 rotatable bond(s); 64 trajectories per round, 200 refinement steps, at most 3 round(s)
+2026-11-18 06:02:28,045 - INFO -   Sampling batch of 9 pose(s) (0/9 passing so far) …
+2026-11-18 06:02:32,495 - INFO -     Pose 01 SAVED -> pose_01.sdf — min_prot_dist=2.105 A  grid_dist=0.98 A  buried=0.88  clashes=0  tight=0  internal_dev=0.5612 A  [4s]
+2026-11-18 06:02:32,502 - INFO -     Pose 02 SAVED -> pose_02.sdf — min_prot_dist=2.234 A  grid_dist=0.95 A  buried=0.79  clashes=0  tight=0  internal_dev=0.7045 A  [4s]
+2026-11-18 06:02:32,510 - INFO -     Pose 03 SAVED -> pose_03.sdf — min_prot_dist=2.124 A  grid_dist=0.87 A  buried=0.86  clashes=0  tight=1  internal_dev=0.4510 A  [4s]
+2026-11-18 06:02:32,519 - INFO -     Pose 04 SAVED -> pose_04.sdf — min_prot_dist=2.100 A  grid_dist=1.20 A  buried=0.77  clashes=0  tight=2  internal_dev=0.9569 A  [4s]
+2026-11-18 06:02:32,528 - INFO -     Pose 05 SAVED -> pose_05.sdf — min_prot_dist=1.941 A  grid_dist=2.09 A  buried=0.77  clashes=0  tight=0  internal_dev=0.7241 A  [4s]
+2026-11-18 06:02:32,540 - INFO -     Pose 06 SAVED -> pose_06.sdf — min_prot_dist=2.092 A  grid_dist=1.26 A  buried=0.77  clashes=0  tight=0  internal_dev=0.6308 A  [5s]
+2026-11-18 06:02:32,547 - INFO -     Pose 07 SAVED -> pose_07.sdf — min_prot_dist=1.961 A  grid_dist=1.39 A  buried=0.80  clashes=0  tight=1  internal_dev=0.7030 A  [5s]
+2026-11-18 06:02:32,553 - INFO -     Pose 08 SAVED -> pose_08.sdf — min_prot_dist=1.862 A  grid_dist=1.72 A  buried=0.77  clashes=0  tight=0  internal_dev=0.7468 A  [5s]
+2026-11-18 06:02:32,560 - INFO -     Pose 09 SAVED -> pose_09.sdf — min_prot_dist=2.038 A  grid_dist=0.87 A  buried=0.82  clashes=0  tight=0  internal_dev=0.6805 A  [5s]
+2026-11-18 06:02:32,562 - INFO - Round finished: 64 trajectory(ies) refined, 9/9 accepted.
+2026-11-18 06:02:32,565 - INFO - Sampling complete in 4.5s  |  9/9 pose(s) returned  |  9 sampled  |  9 passing >= 1.80 A, 0 flagged  |  mean burial 0.80
+2026-11-18 06:02:32,566 - INFO - Saved 9 pose(s) → ../../../Urgent_project/Project4/silicodock/result_top18/R1_entry_00001_conf_01
+2026-11-18 06:02:32,567 - INFO - 
+============================================================
+2026-11-18 06:02:32,568 - INFO - Docking: R128_entry_00012_conf_01.sdf
+2026-11-18 06:02:32,569 - INFO - Out dir: ../../../Urgent_project/Project4/silicodock/result_top18/R128_entry_00012_conf_01
+2026-11-18 06:02:32,570 - INFO - ============================================================
+2026-11-18 06:02:32,595 - INFO - Auto-pocket: radius=14.3 Å  →  530 pocket atoms
+2026-11-18 06:02:32,596 - INFO - Ligand size: 50 atoms, reach=6.3 Å, Rg=3.9 Å  →  max_com_shift=5.3 Å (auto), max_grid_dist=6.3 Å (auto)
+2026-11-18 06:02:32,631 - INFO - v8 pose model attached (530 pocket atoms, 16 flow steps)
+2026-11-18 06:02:32,638 - INFO - Sampling mode: FLEXIBLE LIGAND on cuda: 5 rotatable bond(s); 64 trajectories per round, 200 refinement steps, at most 3 round(s)
+2026-11-18 06:02:32,646 - INFO -   Sampling batch of 9 pose(s) (0/9 passing so far) …
+2026-11-18 06:02:37,598 - INFO -     Pose 01 SAVED -> pose_01.sdf — min_prot_dist=2.091 A  grid_dist=2.64 A  buried=0.82  clashes=0  tight=3  internal_dev=0.4164 A  [5s]
+2026-11-18 06:02:37,607 - INFO -     Pose 02 SAVED -> pose_02.sdf — min_prot_dist=2.045 A  grid_dist=1.59 A  buried=0.88  clashes=0  tight=2  internal_dev=0.5906 A  [5s]
+2026-11-18 06:02:37,617 - INFO -     Pose 03 SAVED -> pose_03.sdf — min_prot_dist=2.100 A  grid_dist=1.57 A  buried=0.90  clashes=0  tight=0  internal_dev=0.4028 A  [5s]
+2026-11-18 06:02:37,626 - INFO -     Pose 04 SAVED -> pose_04.sdf — min_prot_dist=2.192 A  grid_dist=1.31 A  buried=0.78  clashes=0  tight=0  internal_dev=0.5687 A  [5s]
+2026-11-18 06:02:37,632 - INFO -     Pose 05 SAVED -> pose_05.sdf — min_prot_dist=2.197 A  grid_dist=2.87 A  buried=0.78  clashes=0  tight=1  internal_dev=0.7111 A  [5s]
+2026-11-18 06:02:37,640 - INFO -     Pose 06 SAVED -> pose_06.sdf — min_prot_dist=2.104 A  grid_dist=2.00 A  buried=0.74  clashes=0  tight=1  internal_dev=0.6258 A  [5s]
+2026-11-18 06:02:37,649 - INFO -     Pose 07 SAVED -> pose_07.sdf — min_prot_dist=2.049 A  grid_dist=1.78 A  buried=0.84  clashes=0  tight=1  internal_dev=0.1661 A  [5s]
+2026-11-18 06:02:37,657 - INFO -     Pose 08 SAVED -> pose_08.sdf — min_prot_dist=2.265 A  grid_dist=1.63 A  buried=0.80  clashes=0  tight=0  internal_dev=0.4157 A  [5s]
+2026-11-18 06:02:37,666 - INFO -     Pose 09 SAVED -> pose_09.sdf — min_prot_dist=2.141 A  grid_dist=2.82 A  buried=0.76  clashes=0  tight=0  internal_dev=0.6328 A  [5s]
+2026-11-18 06:02:37,667 - INFO - Round finished: 64 trajectory(ies) refined, 9/9 accepted.
+2026-11-18 06:02:37,669 - INFO - Sampling complete in 5.0s  |  9/9 pose(s) returned  |  9 sampled  |  9 passing >= 1.80 A, 0 flagged  |  mean burial 0.81
+2026-11-18 06:02:37,670 - INFO - Saved 9 pose(s) → ../../../Urgent_project/Project4/silicodock/result_top18/R128_entry_00012_conf_01
+2026-11-18 06:02:37,672 - INFO - 
+============================================================
+2026-11-18 06:02:37,673 - INFO - Docking: R96_entry_00020_conf_01.sdf
+2026-11-18 06:02:37,674 - INFO - Out dir: ../../../Urgent_project/Project4/silicodock/result_top18/R96_entry_00020_conf_01
+2026-11-18 06:02:37,675 - INFO - ============================================================
+2026-11-18 06:02:37,706 - INFO - Auto-pocket: radius=14.3 Å  →  530 pocket atoms
+2026-11-18 06:02:37,707 - INFO - Ligand size: 56 atoms, reach=6.3 Å, Rg=4.1 Å  →  max_com_shift=5.3 Å (auto), max_grid_dist=6.3 Å (auto)
+2026-11-18 06:02:37,738 - INFO - v8 pose model attached (530 pocket atoms, 16 flow steps)
+2026-11-18 06:02:37,740 - INFO - Sampling mode: FLEXIBLE LIGAND on cuda: 4 rotatable bond(s); 64 trajectories per round, 200 refinement steps, at most 3 round(s)
+2026-11-18 06:02:37,747 - INFO -   Sampling batch of 9 pose(s) (0/9 passing so far) …
+2026-11-18 06:02:43,356 - INFO -     Pose 01 SAVED -> pose_01.sdf — min_prot_dist=2.100 A  grid_dist=2.30 A  buried=0.91  clashes=0  tight=1  internal_dev=0.4782 A  [6s]
+2026-11-18 06:02:43,364 - INFO -     Pose 02 SAVED -> pose_02.sdf — min_prot_dist=2.097 A  grid_dist=1.96 A  buried=0.82  clashes=0  tight=2  internal_dev=0.4821 A  [6s]
+2026-11-18 06:02:43,406 - INFO -     Pose 03 SAVED -> pose_03.sdf — min_prot_dist=2.021 A  grid_dist=1.55 A  buried=0.86  clashes=0  tight=0  internal_dev=0.4288 A  [6s]
+2026-11-18 06:02:43,419 - INFO -     Pose 04 SAVED -> pose_04.sdf — min_prot_dist=2.106 A  grid_dist=1.67 A  buried=0.77  clashes=0  tight=1  internal_dev=0.3162 A  [6s]
+2026-11-18 06:02:43,428 - INFO -     Pose 05 SAVED -> pose_05.sdf — min_prot_dist=2.046 A  grid_dist=0.84 A  buried=0.84  clashes=0  tight=1  internal_dev=0.3194 A  [6s]
+2026-11-18 06:02:43,437 - INFO -     Pose 06 SAVED -> pose_06.sdf — min_prot_dist=2.043 A  grid_dist=1.52 A  buried=0.80  clashes=0  tight=2  internal_dev=0.5249 A  [6s]
+2026-11-18 06:02:43,444 - INFO -     Pose 07 SAVED -> pose_07.sdf — min_prot_dist=2.010 A  grid_dist=2.88 A  buried=0.82  clashes=0  tight=0  internal_dev=0.5232 A  [6s]
+2026-11-18 06:02:43,453 - INFO -     Pose 08 SAVED -> pose_08.sdf — min_prot_dist=2.023 A  grid_dist=2.40 A  buried=0.79  clashes=0  tight=1  internal_dev=0.4357 A  [6s]
+2026-11-18 06:02:43,462 - INFO -     Pose 09 SAVED -> pose_09.sdf — min_prot_dist=2.181 A  grid_dist=2.32 A  buried=0.86  clashes=0  tight=0  internal_dev=0.3603 A  [6s]
+2026-11-18 06:02:43,463 - INFO - Round finished: 64 trajectory(ies) refined, 9/9 accepted.
+2026-11-18 06:02:43,466 - INFO - Sampling complete in 5.7s  |  9/9 pose(s) returned  |  9 sampled  |  9 passing >= 1.80 A, 0 flagged  |  mean burial 0.83
+2026-11-18 06:02:43,467 - INFO - Saved 9 pose(s) → ../../../Urgent_project/Project4/silicodock/result_top18/R96_entry_00020_conf_01
+2026-11-18 06:02:43,468 - INFO - 
+============================================================
+2026-11-18 06:02:43,469 - INFO - Docking: R110_entry_00014_conf_01.sdf
+2026-11-18 06:02:43,470 - INFO - Out dir: ../../../Urgent_project/Project4/silicodock/result_top18/R110_entry_00014_conf_01
+2026-11-18 06:02:43,471 - INFO - ============================================================
+2026-11-18 06:02:43,503 - INFO - Auto-pocket: radius=14.7 Å  →  561 pocket atoms
+2026-11-18 06:02:43,505 - INFO - Ligand size: 54 atoms, reach=6.7 Å, Rg=4.2 Å  →  max_com_shift=5.5 Å (auto), max_grid_dist=6.5 Å (auto)
+2026-11-18 06:02:43,536 - INFO - v8 pose model attached (561 pocket atoms, 16 flow steps)
+2026-11-18 06:02:43,538 - INFO - Sampling mode: FLEXIBLE LIGAND on cuda: 5 rotatable bond(s); 64 trajectories per round, 200 refinement steps, at most 3 round(s)
+2026-11-18 06:02:43,546 - INFO -   Sampling batch of 9 pose(s) (0/9 passing so far) …
+2026-11-18 06:02:51,314 - INFO -     Pose 01 SAVED -> pose_01.sdf — min_prot_dist=2.108 A  grid_dist=1.55 A  buried=0.85  clashes=0  tight=1  internal_dev=0.4079 A  [8s]
+2026-11-18 06:02:51,323 - INFO -     Pose 02 SAVED -> pose_02.sdf — min_prot_dist=2.183 A  grid_dist=1.99 A  buried=0.89  clashes=0  tight=2  internal_dev=0.2047 A  [8s]
+2026-11-18 06:02:51,335 - INFO -     Pose 03 SAVED -> pose_03.sdf — min_prot_dist=1.910 A  grid_dist=2.67 A  buried=0.85  clashes=0  tight=2  internal_dev=0.4892 A  [8s]
+2026-11-18 06:02:51,345 - INFO -     Pose 04 SAVED -> pose_04.sdf — min_prot_dist=2.173 A  grid_dist=1.05 A  buried=0.83  clashes=0  tight=1  internal_dev=0.3999 A  [8s]
+2026-11-18 06:02:51,354 - INFO -     Pose 05 SAVED -> pose_05.sdf — min_prot_dist=2.098 A  grid_dist=1.30 A  buried=0.80  clashes=0  tight=1  internal_dev=0.5021 A  [8s]
+2026-11-18 06:02:51,362 - INFO -     Pose 06 SAVED -> pose_06.sdf — min_prot_dist=2.037 A  grid_dist=1.33 A  buried=0.78  clashes=0  tight=0  internal_dev=0.4876 A  [8s]
+2026-11-18 06:02:51,372 - INFO -     Pose 07 SAVED -> pose_07.sdf — min_prot_dist=2.049 A  grid_dist=2.79 A  buried=0.81  clashes=0  tight=1  internal_dev=0.4910 A  [8s]
+2026-11-18 06:02:51,379 - INFO -     Pose 08 SAVED -> pose_08.sdf — min_prot_dist=2.040 A  grid_dist=1.44 A  buried=0.76  clashes=0  tight=1  internal_dev=0.4893 A  [8s]
+2026-11-18 06:02:51,386 - INFO -     Pose 09 SAVED -> pose_09.sdf — min_prot_dist=2.114 A  grid_dist=2.95 A  buried=0.81  clashes=0  tight=0  internal_dev=0.7380 A  [8s]
+2026-11-18 06:02:51,387 - INFO - Round finished: 64 trajectory(ies) refined, 9/9 accepted.
+2026-11-18 06:02:51,389 - INFO - Sampling complete in 7.8s  |  9/9 pose(s) returned  |  9 sampled  |  9 passing >= 1.80 A, 0 flagged  |  mean burial 0.82
+2026-11-18 06:02:51,390 - INFO - Saved 9 pose(s) → ../../../Urgent_project/Project4/silicodock/result_top18/R110_entry_00014_conf_01
+2026-11-18 06:02:51,391 - INFO - 
+============================================================
+2026-11-18 06:02:51,392 - INFO - Docking: R35_entry_00009_conf_01.sdf
+2026-11-18 06:02:51,392 - INFO - Out dir: ../../../Urgent_project/Project4/silicodock/result_top18/R35_entry_00009_conf_01
+2026-11-18 06:02:51,393 - INFO - ============================================================
+2026-11-18 06:02:51,421 - INFO - Auto-pocket: radius=15.2 Å  →  605 pocket atoms
+2026-11-18 06:02:51,423 - INFO - Ligand size: 47 atoms, reach=7.2 Å, Rg=4.2 Å  →  max_com_shift=5.7 Å (auto), max_grid_dist=6.7 Å (auto)
+2026-11-18 06:02:51,456 - INFO - v8 pose model attached (605 pocket atoms, 16 flow steps)
+2026-11-18 06:02:51,459 - INFO - Sampling mode: FLEXIBLE LIGAND on cuda: 4 rotatable bond(s); 64 trajectories per round, 200 refinement steps, at most 3 round(s)
+2026-11-18 06:02:51,466 - INFO -   Sampling batch of 9 pose(s) (0/9 passing so far) …
+2026-11-18 06:02:56,737 - INFO -     Pose 01 SAVED -> pose_01.sdf — min_prot_dist=2.132 A  grid_dist=1.87 A  buried=0.85  clashes=0  tight=1  internal_dev=0.5104 A  [5s]
+2026-11-18 06:02:56,746 - INFO -     Pose 02 SAVED -> pose_02.sdf — min_prot_dist=2.103 A  grid_dist=2.22 A  buried=0.89  clashes=0  tight=1  internal_dev=0.4113 A  [5s]
+2026-11-18 06:02:56,791 - INFO -     Pose 03 SAVED -> pose_03.sdf — min_prot_dist=2.204 A  grid_dist=1.45 A  buried=0.89  clashes=0  tight=0  internal_dev=0.1675 A  [5s]
+2026-11-18 06:02:56,799 - INFO -     Pose 04 SAVED -> pose_04.sdf — min_prot_dist=2.281 A  grid_dist=2.11 A  buried=0.89  clashes=0  tight=0  internal_dev=0.4393 A  [5s]
+2026-11-18 06:02:56,806 - INFO -     Pose 05 SAVED -> pose_05.sdf — min_prot_dist=2.182 A  grid_dist=1.94 A  buried=0.89  clashes=0  tight=0  internal_dev=0.5246 A  [5s]
+2026-11-18 06:02:56,813 - INFO -     Pose 06 SAVED -> pose_06.sdf — min_prot_dist=2.104 A  grid_dist=2.30 A  buried=0.85  clashes=0  tight=1  internal_dev=0.3626 A  [5s]
+2026-11-18 06:02:56,819 - INFO -     Pose 07 SAVED -> pose_07.sdf — min_prot_dist=2.115 A  grid_dist=3.53 A  buried=0.85  clashes=0  tight=0  internal_dev=0.4543 A  [5s]
+2026-11-18 06:02:56,827 - INFO -     Pose 08 SAVED -> pose_08.sdf — min_prot_dist=2.137 A  grid_dist=1.95 A  buried=0.83  clashes=0  tight=1  internal_dev=0.5383 A  [5s]
+2026-11-18 06:02:56,834 - INFO -     Pose 09 SAVED -> pose_09.sdf — min_prot_dist=2.166 A  grid_dist=1.56 A  buried=0.87  clashes=0  tight=0  internal_dev=0.3848 A  [5s]
+2026-11-18 06:02:56,835 - INFO - Round finished: 64 trajectory(ies) refined, 9/9 accepted.
+2026-11-18 06:02:56,837 - INFO - Sampling complete in 5.4s  |  9/9 pose(s) returned  |  9 sampled  |  9 passing >= 1.80 A, 0 flagged  |  mean burial 0.87
+2026-11-18 06:02:56,839 - INFO - Saved 9 pose(s) → ../../../Urgent_project/Project4/silicodock/result_top18/R35_entry_00009_conf_01
+2026-11-18 06:02:56,840 - INFO - 
+============================================================
+2026-11-18 06:02:56,842 - INFO - Docking: R139_entry_00003_conf_01.sdf
+2026-11-18 06:02:56,843 - INFO - Out dir: ../../../Urgent_project/Project4/silicodock/result_top18/R139_entry_00003_conf_01
+2026-11-18 06:02:56,844 - INFO - ============================================================
+2026-11-18 06:02:56,881 - INFO - Auto-pocket: radius=13.7 Å  →  472 pocket atoms
+2026-11-18 06:02:56,883 - INFO - Ligand size: 44 atoms, reach=5.7 Å, Rg=3.7 Å  →  max_com_shift=5.0 Å (auto), max_grid_dist=6.0 Å (auto)
+2026-11-18 06:02:56,939 - INFO - v8 pose model attached (472 pocket atoms, 16 flow steps)
+2026-11-18 06:02:56,941 - INFO - Sampling mode: FLEXIBLE LIGAND on cuda: 3 rotatable bond(s); 64 trajectories per round, 200 refinement steps, at most 3 round(s)
+2026-11-18 06:02:56,948 - INFO -   Sampling batch of 9 pose(s) (0/9 passing so far) …
+2026-11-18 06:03:00,611 - INFO -     Pose 01 SAVED -> pose_01.sdf — min_prot_dist=2.027 A  grid_dist=3.57 A  buried=0.75  clashes=0  tight=1  internal_dev=0.4947 A  [4s]
+2026-11-18 06:03:00,620 - INFO -     Pose 02 SAVED -> pose_02.sdf — min_prot_dist=2.024 A  grid_dist=2.14 A  buried=0.80  clashes=0  tight=1  internal_dev=0.4150 A  [4s]
+2026-11-18 06:03:00,630 - INFO -     Pose 03 SAVED -> pose_03.sdf — min_prot_dist=2.075 A  grid_dist=2.29 A  buried=0.89  clashes=0  tight=0  internal_dev=0.3864 A  [4s]
+2026-11-18 06:03:00,638 - INFO -     Pose 04 SAVED -> pose_04.sdf — min_prot_dist=2.169 A  grid_dist=2.93 A  buried=0.91  clashes=0  tight=1  internal_dev=0.4428 A  [4s]
+2026-11-18 06:03:00,644 - INFO -     Pose 05 SAVED -> pose_05.sdf — min_prot_dist=2.026 A  grid_dist=2.33 A  buried=0.98  clashes=0  tight=1  internal_dev=0.3804 A  [4s]
+2026-11-18 06:03:00,650 - INFO -     Pose 06 SAVED -> pose_06.sdf — min_prot_dist=2.320 A  grid_dist=2.20 A  buried=0.80  clashes=0  tight=0  internal_dev=0.1758 A  [4s]
+2026-11-18 06:03:00,657 - INFO -     Pose 07 SAVED -> pose_07.sdf — min_prot_dist=2.281 A  grid_dist=1.65 A  buried=0.86  clashes=0  tight=0  internal_dev=0.6310 A  [4s]
+2026-11-18 06:03:00,665 - INFO -     Pose 08 SAVED -> pose_08.sdf — min_prot_dist=2.012 A  grid_dist=2.32 A  buried=0.82  clashes=0  tight=0  internal_dev=0.5334 A  [4s]
+2026-11-18 06:03:00,674 - INFO -     Pose 09 SAVED -> pose_09.sdf — min_prot_dist=2.182 A  grid_dist=2.89 A  buried=0.75  clashes=0  tight=1  internal_dev=0.3487 A  [4s]
+2026-11-18 06:03:00,675 - INFO - Round finished: 64 trajectory(ies) refined, 9/9 accepted.
+2026-11-18 06:03:00,677 - INFO - Sampling complete in 3.7s  |  9/9 pose(s) returned  |  9 sampled  |  9 passing >= 1.80 A, 0 flagged  |  mean burial 0.84
+2026-11-18 06:03:00,678 - INFO - Saved 9 pose(s) → ../../../Urgent_project/Project4/silicodock/result_top18/R139_entry_00003_conf_01
+2026-11-18 06:03:00,680 - INFO - 
+============================================================
+2026-11-18 06:03:00,681 - INFO - Docking: R104_entry_00007_conf_01.sdf
+2026-11-18 06:03:00,682 - INFO - Out dir: ../../../Urgent_project/Project4/silicodock/result_top18/R104_entry_00007_conf_01
+2026-11-18 06:03:00,684 - INFO - ============================================================
+2026-11-18 06:03:00,706 - INFO - Auto-pocket: radius=13.6 Å  →  468 pocket atoms
+2026-11-18 06:03:00,707 - INFO - Ligand size: 43 atoms, reach=5.6 Å, Rg=3.6 Å  →  max_com_shift=5.0 Å (auto), max_grid_dist=6.0 Å (auto)
+2026-11-18 06:03:00,734 - INFO - v8 pose model attached (468 pocket atoms, 16 flow steps)
+2026-11-18 06:03:00,738 - INFO - Sampling mode: FLEXIBLE LIGAND on cuda: 5 rotatable bond(s); 64 trajectories per round, 200 refinement steps, at most 3 round(s)
+2026-11-18 06:03:00,746 - INFO -   Sampling batch of 9 pose(s) (0/9 passing so far) …
+2026-11-18 06:03:05,195 - INFO -     Pose 01 SAVED -> pose_01.sdf — min_prot_dist=2.220 A  grid_dist=2.40 A  buried=0.95  clashes=0  tight=0  internal_dev=0.4390 A  [4s]
+2026-11-18 06:03:05,223 - INFO -     Pose 02 SAVED -> pose_02.sdf — min_prot_dist=2.113 A  grid_dist=2.40 A  buried=0.91  clashes=0  tight=2  internal_dev=0.3791 A  [4s]
+2026-11-18 06:03:05,235 - INFO -     Pose 03 SAVED -> pose_03.sdf — min_prot_dist=2.164 A  grid_dist=2.06 A  buried=0.88  clashes=0  tight=1  internal_dev=0.5377 A  [4s]
+2026-11-18 06:03:05,266 - INFO -     Pose 04 SAVED -> pose_04.sdf — min_prot_dist=2.147 A  grid_dist=2.21 A  buried=0.91  clashes=0  tight=0  internal_dev=0.4336 A  [5s]
+2026-11-18 06:03:05,295 - INFO -     Pose 05 SAVED -> pose_05.sdf — min_prot_dist=2.063 A  grid_dist=1.55 A  buried=0.93  clashes=0  tight=1  internal_dev=0.4869 A  [5s]
+2026-11-18 06:03:05,308 - INFO -     Pose 06 SAVED -> pose_06.sdf — min_prot_dist=2.046 A  grid_dist=2.41 A  buried=0.93  clashes=0  tight=2  internal_dev=0.5044 A  [5s]
+2026-11-18 06:03:05,328 - INFO -     Pose 07 SAVED -> pose_07.sdf — min_prot_dist=2.106 A  grid_dist=2.80 A  buried=0.95  clashes=0  tight=1  internal_dev=0.3894 A  [5s]
+2026-11-18 06:03:05,342 - INFO -     Pose 08 SAVED -> pose_08.sdf — min_prot_dist=1.969 A  grid_dist=2.80 A  buried=0.86  clashes=0  tight=0  internal_dev=0.4870 A  [5s]
+2026-11-18 06:03:05,353 - INFO -     Pose 09 SAVED -> pose_09.sdf — min_prot_dist=1.957 A  grid_dist=3.59 A  buried=0.84  clashes=0  tight=0  internal_dev=0.5183 A  [5s]
+2026-11-18 06:03:05,355 - INFO - Round finished: 64 trajectory(ies) refined, 9/9 accepted.
+2026-11-18 06:03:05,358 - INFO - Sampling complete in 4.6s  |  9/9 pose(s) returned  |  9 sampled  |  9 passing >= 1.80 A, 0 flagged  |  mean burial 0.91
+2026-11-18 06:03:05,359 - INFO - Saved 9 pose(s) → ../../../Urgent_project/Project4/silicodock/result_top18/R104_entry_00007_conf_01
+2026-11-18 06:03:05,361 - INFO - 
+============================================================
+2026-11-18 06:03:05,362 - INFO - Docking: R7_entry_00013_conf_01.sdf
+2026-11-18 06:03:05,363 - INFO - Out dir: ../../../Urgent_project/Project4/silicodock/result_top18/R7_entry_00013_conf_01
+2026-11-18 06:03:05,365 - INFO - ============================================================
+2026-11-18 06:03:05,399 - INFO - Auto-pocket: radius=13.4 Å  →  456 pocket atoms
+2026-11-18 06:03:05,401 - INFO - Ligand size: 56 atoms, reach=5.4 Å, Rg=3.8 Å  →  max_com_shift=4.9 Å (auto), max_grid_dist=5.9 Å (auto)
+2026-11-18 06:03:05,433 - INFO - v8 pose model attached (456 pocket atoms, 16 flow steps)
+2026-11-18 06:03:05,435 - INFO - Sampling mode: FLEXIBLE LIGAND on cuda: 5 rotatable bond(s); 64 trajectories per round, 200 refinement steps, at most 3 round(s)
+2026-11-18 06:03:05,440 - INFO -   Sampling batch of 9 pose(s) (0/9 passing so far) …
+2026-11-18 06:03:10,566 - INFO -     Pose 01 SAVED -> pose_01.sdf — min_prot_dist=2.119 A  grid_dist=1.57 A  buried=0.82  clashes=0  tight=0  internal_dev=0.7712 A  [5s]
+2026-11-18 06:03:10,577 - INFO -     Pose 02 SAVED -> pose_02.sdf — min_prot_dist=2.083 A  grid_dist=1.98 A  buried=0.82  clashes=0  tight=0  internal_dev=0.8057 A  [5s]
+2026-11-18 06:03:10,585 - INFO -     Pose 03 SAVED -> pose_03.sdf — min_prot_dist=2.162 A  grid_dist=1.46 A  buried=0.77  clashes=0  tight=2  internal_dev=0.7794 A  [5s]
+2026-11-18 06:03:10,596 - INFO -     Pose 04 SAVED -> pose_04.sdf — min_prot_dist=1.925 A  grid_dist=1.42 A  buried=0.84  clashes=0  tight=0  internal_dev=0.6690 A  [5s]
+2026-11-18 06:03:10,604 - INFO -     Pose 05 SAVED -> pose_05.sdf — min_prot_dist=2.119 A  grid_dist=1.53 A  buried=0.80  clashes=0  tight=0  internal_dev=0.7163 A  [5s]
+2026-11-18 06:03:10,614 - INFO -     Pose 06 SAVED -> pose_06.sdf — min_prot_dist=1.978 A  grid_dist=0.44 A  buried=0.79  clashes=0  tight=0  internal_dev=0.7007 A  [5s]
+2026-11-18 06:03:10,622 - INFO -     Pose 07 SAVED -> pose_07.sdf — min_prot_dist=2.334 A  grid_dist=1.09 A  buried=0.73  clashes=0  tight=0  internal_dev=0.8881 A  [5s]
+2026-11-18 06:03:10,630 - INFO -     Pose 08 SAVED -> pose_08.sdf — min_prot_dist=2.060 A  grid_dist=2.37 A  buried=0.77  clashes=0  tight=0  internal_dev=0.7791 A  [5s]
+2026-11-18 06:03:10,638 - INFO -     Pose 09 SAVED -> pose_09.sdf — min_prot_dist=2.132 A  grid_dist=1.68 A  buried=0.84  clashes=0  tight=3  internal_dev=0.7634 A  [5s]
+2026-11-18 06:03:10,640 - INFO - Round finished: 64 trajectory(ies) refined, 9/9 accepted.
+2026-11-18 06:03:10,643 - INFO - Sampling complete in 5.2s  |  9/9 pose(s) returned  |  9 sampled  |  9 passing >= 1.80 A, 0 flagged  |  mean burial 0.80
+2026-11-18 06:03:10,644 - INFO - Saved 9 pose(s) → ../../../Urgent_project/Project4/silicodock/result_top18/R7_entry_00013_conf_01
+2026-11-18 06:03:10,649 - INFO - Clash-free policy: 18/18 ligand(s) received all 9 pose(s); 0 received fewer (listed in incomplete_ligands.csv).
+2026-11-18 06:03:10,650 - INFO - 
+============================================================
+2026-11-18 06:03:10,651 - INFO - Done in 98.4s  |  source: multi-ligand SDF 'top18_2NNQ_plants.sdf' (18 molecules)
+2026-11-18 06:03:10,652 - INFO - Total poses generated: 162
+2026-11-18 06:03:10,653 - INFO -   R117_entry_00021_conf_01.sdf                9 pose(s)       → ../../../Urgent_project/Project4/silicodock/result_top18/R117_entry_00021_conf_01
+2026-11-18 06:03:10,654 - INFO -   R115_entry_00019_conf_01.sdf                9 pose(s)       → ../../../Urgent_project/Project4/silicodock/result_top18/R115_entry_00019_conf_01
+2026-11-18 06:03:10,655 - INFO -   R74_entry_00017_conf_01.sdf                 9 pose(s)       → ../../../Urgent_project/Project4/silicodock/result_top18/R74_entry_00017_conf_01
+2026-11-18 06:03:10,656 - INFO -   R141_entry_00006_conf_01.sdf                9 pose(s)       → ../../../Urgent_project/Project4/silicodock/result_top18/R141_entry_00006_conf_01
+2026-11-18 06:03:10,657 - INFO -   R22_entry_00016_conf_01.sdf                 9 pose(s)       → ../../../Urgent_project/Project4/silicodock/result_top18/R22_entry_00016_conf_01
+2026-11-18 06:03:10,658 - INFO -   R71_entry_00014_conf_01.sdf                 9 pose(s)       → ../../../Urgent_project/Project4/silicodock/result_top18/R71_entry_00014_conf_01
+2026-11-18 06:03:10,659 - INFO -   R137_entry_00001_conf_01.sdf                9 pose(s)       → ../../../Urgent_project/Project4/silicodock/result_top18/R137_entry_00001_conf_01
+2026-11-18 06:03:10,660 - INFO -   R133_entry_00018_conf_01.sdf                9 pose(s)       → ../../../Urgent_project/Project4/silicodock/result_top18/R133_entry_00018_conf_01
+2026-11-18 06:03:10,661 - INFO -   R100_entry_00003_conf_01.sdf                9 pose(s)       → ../../../Urgent_project/Project4/silicodock/result_top18/R100_entry_00003_conf_01
+2026-11-18 06:03:10,662 - INFO -   R126_entry_00010_conf_01.sdf                9 pose(s)       → ../../../Urgent_project/Project4/silicodock/result_top18/R126_entry_00010_conf_01
+2026-11-18 06:03:10,663 - INFO -   R1_entry_00001_conf_01.sdf                  9 pose(s)       → ../../../Urgent_project/Project4/silicodock/result_top18/R1_entry_00001_conf_01
+2026-11-18 06:03:10,664 - INFO -   R128_entry_00012_conf_01.sdf                9 pose(s)       → ../../../Urgent_project/Project4/silicodock/result_top18/R128_entry_00012_conf_01
+2026-11-18 06:03:10,665 - INFO -   R96_entry_00020_conf_01.sdf                 9 pose(s)       → ../../../Urgent_project/Project4/silicodock/result_top18/R96_entry_00020_conf_01
+2026-11-18 06:03:10,666 - INFO -   R110_entry_00014_conf_01.sdf                9 pose(s)       → ../../../Urgent_project/Project4/silicodock/result_top18/R110_entry_00014_conf_01
+2026-11-18 06:03:10,667 - INFO -   R35_entry_00009_conf_01.sdf                 9 pose(s)       → ../../../Urgent_project/Project4/silicodock/result_top18/R35_entry_00009_conf_01
+2026-11-18 06:03:10,668 - INFO -   R139_entry_00003_conf_01.sdf                9 pose(s)       → ../../../Urgent_project/Project4/silicodock/result_top18/R139_entry_00003_conf_01
+2026-11-18 06:03:10,669 - INFO -   R104_entry_00007_conf_01.sdf                9 pose(s)       → ../../../Urgent_project/Project4/silicodock/result_top18/R104_entry_00007_conf_01
+2026-11-18 06:03:10,670 - INFO -   R7_entry_00013_conf_01.sdf                  9 pose(s)       → ../../../Urgent_project/Project4/silicodock/result_top18/R7_entry_00013_conf_01
+2026-11-18 06:03:10,672 - INFO - ============================================================
