@@ -1,0 +1,4 @@
+hydrophobic_interactions {LIG},"PHE 16, TYR 19, THR 60, ILE 62, ALA 75, ILE 104"
+hydrogen_bonds {LIG},SER 55
+salt_bridges {LIG},"GLU 72, ARG 78"
+pi_cation_interactions {LIG},ARG 78

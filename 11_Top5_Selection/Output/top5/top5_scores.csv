@@ -1,0 +1,6 @@
+rank,ligand_id,pose_name,pose_file,score,extracted_file,within_threshold,min_dist_ang,buried_frac,internal_dev_ang,n_clashes,n_tight,fit_energy
+1,R115,R115_entry_00019_conf_01,pose_02.sdf,6.670883,rank1_R115_pose_02.sdf,yes,1.916,0.83,0.6606,0,0,-16.70
+2,R74,R74_entry_00017_conf_01,pose_03.sdf,6.577492,rank2_R74_pose_03.sdf,yes,2.089,0.81,0.6880,0,0,-15.15
+3,R117,R117_entry_00021_conf_01,pose_02.sdf,6.570206,rank3_R117_pose_02.sdf,yes,2.033,0.88,0.7148,0,0,-16.37
+4,R22,R22_entry_00016_conf_01,pose_05.sdf,6.55947,rank4_R22_pose_05.sdf,yes,2.121,0.87,0.5327,0,0,-16.31
+5,R96,R96_entry_00020_conf_01,pose_03.sdf,6.545479,rank5_R96_pose_03.sdf,yes,2.021,0.86,0.4288,0,0,-14.15

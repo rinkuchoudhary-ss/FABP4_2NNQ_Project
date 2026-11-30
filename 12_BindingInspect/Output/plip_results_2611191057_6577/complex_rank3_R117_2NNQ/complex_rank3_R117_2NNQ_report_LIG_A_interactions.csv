@@ -1,0 +1,3 @@
+hydrophobic_interactions {LIG},"PHE 16, PRO 38, THR 74, ALA 75, VAL 115, ARG 126"
+hydrogen_bonds {LIG},ALA 75
+pi_stacks {LIG},PHE 16
